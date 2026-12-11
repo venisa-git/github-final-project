@@ -1,0 +1,266 @@
+Smart Campus Navigation System – Project Problem Statement
+Your idea, Smart Campus Navigation System, can solve a genuine real-world problem. The key is to avoid making it just another Google Maps clone. Focus on helping students, visitors, parents, and new faculty navigate a large college campus easily.
+
+I'll define a practical project that you can realistically build, demonstrate, and complete within a limited time.
+
+1. Real-world problem statement
+Perrone Robotics and Global Finance Group Partner to Bring Turnkey Autonomous Vehicle Program to University and College Campuses — Perrone Robotics, Inc.
+ 
+Newcastle University Students' Union
+ 
+Lane Community College board approves tuition boost
+
+ 
+Problem Statement
+
+Large educational campuses often contain multiple academic blocks, laboratories, libraries, administrative offices, hostels, cafeterias, auditoriums, and other facilities. Students, new faculty members, parents, and visitors frequently face difficulties locating these places, especially when they are unfamiliar with the campus.
+
+Traditional campus maps and signboards provide limited assistance because they may be outdated, difficult to interpret, or unable to provide personalized directions.
+
+As a result, people waste time searching for locations, arrive late to classes or appointments, and depend on others for directions.
+
+There is a need for a centralized Smart Campus Navigation System that allows users to search for campus locations, view them on an interactive map, and receive the shortest available walking route to their destination.
+
+2. What problem will your project solve?
+Your system should address these five practical problems:
+
+Real-world problem
+
+Your solution
+
+New students cannot find classrooms
+
+Search classrooms and buildings
+
+Visitors struggle to find offices
+
+Location directory
+
+Students waste time finding buildings
+
+Walking directions
+
+People don't know available facilities
+
+Campus facility locator
+
+Campus information is scattered
+
+Centralized campus map
+
+3. Proposed solution
+Build a web application where users can:
+
+Indoor navigation application case study (Campus)
+ 
+Open an interactive campus map.
+
+Search for a building, classroom, laboratory, library, or other facility.
+
+Select their current location.
+
+Select their destination.
+
+View a walking route between the two locations.
+
+See estimated walking distance and travel time.
+
+View details about the selected location.
+
+The application should be simple enough that a first-year student or a visitor can use it without assistance.
+
+4. Features to implement
+I recommend dividing the project into three levels so you don't run out of development time.
+
+Level 1 – Must-have features (MVP)
+Essential
+User-friendly home page.
+
+Interactive campus map.
+
+Search campus buildings and facilities.
+
+Building and location details.
+
+Select starting point and destination.
+
+Display walking routes.
+
+Show approximate distance and walking time.
+
+Level 2 – Useful additional features
+Recommended
+Student and visitor login.
+
+Admin dashboard to add or update locations.
+
+Category-based search (library, labs, canteen, offices).
+
+Mobile-responsive interface.
+
+Frequently visited locations.
+
+Level 3 – Advanced features (only if time permits)
+Optional
+Indoor navigation.
+
+QR-code-based location identification.
+
+Live GPS-based user location.
+
+Accessibility-friendly routes.
+
+Voice-guided directions.
+
+My recommendation: Complete Level 1 first. Don't start with indoor GPS, AI chatbots, or complex real-time tracking. Those can make the project unnecessarily difficult.
+
+5. Suggested technology stack
+For a student project, use technologies that are relatively easy to learn and integrate.
+
+Component
+
+Technology
+
+Frontend
+
+React.js
+
+Styling
+
+Tailwind CSS
+
+Interactive map
+
+Leaflet.js
+
+Map data
+
+OpenStreetMap
+
+Backend
+
+Node.js + Express.js
+
+Database
+
+MongoDB
+
+Route calculation
+
+Graph-based pathfinding (Dijkstra or A*)
+
+Deployment
+
+Vercel + Render
+
+You can also build the first version without a complicated backend by storing campus locations in a JSON file.
+
+6. How your system will work
+Here is the basic application flow:
+
+Open Smart Campus Navigation
+
+View Interactive Campus Map
+
+Search Destination
+
+Select Starting Location
+
+Calculate Walking Route
+
+Display Route, Distance and Estimated Time
+
+7. Example of how a student will use it
+Imagine a new student wants to find the computer science laboratory.
+
+Bowie State University Campus Map | Mappedin
+ 
+Starting point: Main Gate
+
+Destination: Computer Science Laboratory
+
+The system displays the laboratory's location.
+
+It calculates a walking route using campus pathways.
+
+It displays the approximate walking distance and time.
+
+This is a practical problem with a clear solution that you can demonstrate during your project presentation.
+
+8. Development timeline – 4 weeks
+Week
+
+Work
+
+Week 1
+
+Research campus, collect location data, design UI
+
+Week 2
+
+Build interactive map, search and location details
+
+Week 3
+
+Implement route calculation and backend
+
+Week 4
+
+Testing, bug fixing, deployment and documentation
+
+9. How to make this project genuinely useful
+Before coding, do a little real-world research:
+
+Talk to 5–10 first-year students.
+
+Ask visitors whether they struggle to locate campus facilities.
+
+Identify 15–30 important campus locations.
+
+Collect actual walking paths between buildings.
+
+Test your application with someone unfamiliar with the campus.
+
+This will help you build something people can actually use instead of just a project that looks good in a presentation.
+
+10. Final project definition
+You can use this as your initial project proposal:
+
+Project Title: Smart Campus Navigation System
+
+Objective: To develop a web-based navigation platform that helps students, faculty, and visitors efficiently locate campus buildings and facilities through interactive maps, location search, and optimized walking directions.
+
+Expected Outcome: A responsive campus navigation application that reduces the time and confusion associated with finding locations within an educational institution.
+
+Let's finalize the scope before you start coding
+I need just one important detail to make the project plan accurate.
+
+Which type of campus do you want to build this for?
+
+1. Campus selection
+
+
+My own college campus
+
+Any college campus (demo project)
+
+Multiple colleges
+2. How much time do you have?
+
+
+2 weeks
+
+1 month
+
+2 months
+
+3 months
+3. What do you want to build?
+
+
+Web application
+
+Mobile application
+
+Both web and mobile
+Once these are decided, we can turn this into a realistic, step-by-step development plan with a clear scope, database design, UI pages, and working features.
