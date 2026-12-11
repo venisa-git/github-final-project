@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: smart-campus-navigation-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: WALK_SPEED_MPM
+        value: 80
+      - key: MONGODB_URI
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_SETUP_KEY
+        sync: false
