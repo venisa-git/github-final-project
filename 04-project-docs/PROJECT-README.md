@@ -1,0 +1,52 @@
+# Smart Campus Navigation System — AIET, Mijar
+
+Web-based campus wayfinding application for **Alva's Institute of Engineering & Technology (AIET), Shobhavana Campus, Mijar, Moodbidri, Dakshina Kannada, Karnataka**.
+
+## Documentation
+- [PROJECT.TXT](PROJECT.TXT) — Original problem statement
+- [PRD.md](PRD.md) — Product requirements & user stories
+- [TRD.md](TRD.md) — Technical requirements & data schemas
+- [ARCHITECTURE.md](ARCHITECTURE.md) — System & frontend architecture
+- [PHASES.md](PHASES.md) — Implementation phases (Phases 1–6)
+- [CHECKLIST.md](CHECKLIST.md) — Build & verification checklist
+- [WIREFRAMES.md](WIREFRAMES.md) — UI/UX wireframes
+
+---
+
+## Local Setup
+
+### 1. Frontend (`client/`)
+```powershell
+cd client
+npm install
+# Optional: copy .env.example to .env to connect to the Express backend
+npm run validate:campus
+npm test
+npm run dev
+```
+
+### 2. Backend (`server/`)
+```powershell
+cd server
+npm install
+Copy-Item .env.example .env
+# Edit server/.env and set MONGODB_URI + JWT_SECRET (optional; runs in json-fallback mode if omitted)
+npm run seed   # Populates MongoDB Atlas from campusData.json
+npm test
+npm run dev
+```
+
+---
+
+## Deployment Notes (MongoDB Atlas + Render + Vercel)
+1. **MongoDB Atlas (M0):** Create a free cluster, whitelist IP/Render access, set `MONGODB_URI` in `server/.env`, and run `npm --prefix server run seed`.
+2. **Render (Backend Web Service):** Root directory `server`, build command `npm install`, start command `npm start`. Configure `PORT`, `MONGODB_URI`, `CORS_ORIGIN` (your Vercel URL), `WALK_SPEED_MPM=80`, `JWT_SECRET`, and `ADMIN_SETUP_KEY`.
+3. **Vercel (Frontend):** Root directory `client`, build command `npm run build`, output directory `dist` (`vercel.json` handles SPA routing for `/admin`). Configure `VITE_API_BASE_URL` pointing to your Render URL.
+
+---
+
+## 3-Minute Live Demo Script
+1. **Home & Map Discovery (0:00–0:45):** Open the app (no login required), show the campus map centered on Shobhavana Campus, filter pins with Category Chips (`Labs`, `Library`, `Canteen`), and click a **Popular Places** shortcut pill.
+2. **Hero Navigation Flow (0:45–1:45):** Search `"CS Lab"`, inspect `Computer Science Laboratory` (building, 2nd Floor, hours, **Indoor Floors**, and **QR Sign Link**), click **Set as Dest**, pick **Main Gate** as Start, and highlight the walking polyline, distance, walking time, and **Voice** turn-by-turn directions.
+3. **Accessibility & GPS (1:45–2:20):** Toggle **Accessible Route Only** to watch the route switch from the stepped shortcut to the step-free paved ramp, and demonstrate **My GPS** / `?start=main-gate&to=cs-lab` QR deep-linking.
+4. **Admin Dashboard (2:20–3:00):** Sign in as Admin, open **Admin**, click the mini-map to pick coordinates, add a POI or walkway edge, and switch back to the map to show the live update.

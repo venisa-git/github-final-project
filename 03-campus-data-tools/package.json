@@ -1,0 +1,11 @@
+{
+  "name": "smart-campus-data-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Campus dataset (POIs, nodes, edges) plus pathfinding logic and validation/test tooling.",
+  "scripts": {
+    "validate": "node scripts/validateCampusData.mjs",
+    "test": "node --test scripts/testPathfinder.mjs"
+  }
+}
