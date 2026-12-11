@@ -1,0 +1,301 @@
+{
+  "campus": {
+    "name": "Alva's Institute of Engineering & Technology (AIET)",
+    "campusName": "Shobhavana Campus",
+    "location": "Mijar, Moodbidri, Dakshina Kannada, Karnataka, India",
+    "center": {
+      "lat": 13.0236,
+      "lng": 74.9676
+    },
+    "defaultZoom": 17,
+    "bounds": {
+      "southWest": [13.0195, 74.9630],
+      "northEast": [13.0278, 74.9722]
+    },
+    "coordinateStatus": "starter-template-verify-on-campus"
+  },
+  "locations": [
+    {
+      "id": "main-gate",
+      "slug": "main-gate",
+      "name": "AIET Main Entrance Gate",
+      "shortName": "Main Gate",
+      "category": "gate",
+      "building": "Campus Entrance",
+      "floor": "Ground Level",
+      "timings": "Open 24 Hours",
+      "description": "Primary entrance gate to Shobhavana Campus from NH-169 (Mangalore-Moodbidri Highway).",
+      "coordinates": { "lat": 13.0218, "lng": 74.9668 },
+      "nearestNodeId": "node-main-gate",
+      "visitCount": 95
+    },
+    {
+      "id": "admin-block",
+      "slug": "admin-block",
+      "name": "Administrative Block & Principal Office",
+      "shortName": "Admin Block",
+      "category": "office",
+      "building": "Main Administrative Building",
+      "floor": "Ground & 1st Floor",
+      "timings": "09:00 AM - 05:00 PM",
+      "description": "Admissions desk, Principal's office, accounts section, and examination cell.",
+      "coordinates": { "lat": 13.0229, "lng": 74.9674 },
+      "nearestNodeId": "node-admin-entrance",
+      "visitCount": 68
+    },
+    {
+      "id": "cs-lab",
+      "slug": "cs-lab",
+      "name": "Computer Science Laboratory",
+      "shortName": "CS Lab",
+      "category": "laboratory",
+      "building": "CSE & ISE Academic Block",
+      "floor": "2nd Floor",
+      "timings": "08:30 AM - 05:30 PM",
+      "description": "Primary undergraduate programming, networking, and project computing laboratories.",
+      "coordinates": { "lat": 13.0238, "lng": 74.9681 },
+      "nearestNodeId": "node-cse-entrance",
+      "indoorNodeId": "node-cse-2f-lab",
+      "visitCount": 84
+    },
+    {
+      "id": "cse-block",
+      "slug": "cse-block",
+      "name": "CSE & ISE Department Block",
+      "shortName": "CSE Block",
+      "category": "academic",
+      "building": "Computer Science Wing",
+      "floor": "All Floors",
+      "timings": "08:30 AM - 05:30 PM",
+      "description": "Computer Science & Engineering and Information Science classrooms, faculty cabins, and seminar hall.",
+      "coordinates": { "lat": 13.0237, "lng": 74.9679 },
+      "nearestNodeId": "node-cse-entrance"
+    },
+    {
+      "id": "central-library",
+      "slug": "central-library",
+      "name": "Central Library (AIET Knowledge Hub)",
+      "shortName": "Central Library",
+      "category": "library",
+      "building": "Library Complex",
+      "floor": "Ground & 1st Floor",
+      "timings": "08:30 AM - 11:00 PM",
+      "description": "Main reading hall, 52,000+ volumes, digital reference section, and e-journal lab.",
+      "coordinates": { "lat": 13.0234, "lng": 74.9671 },
+      "nearestNodeId": "node-central-plaza",
+      "visitCount": 88
+    },
+    {
+      "id": "ece-block",
+      "slug": "ece-block",
+      "name": "Electronics & Communication Block",
+      "shortName": "ECE Block",
+      "category": "academic",
+      "building": "ECE & EEE Wing",
+      "floor": "All Floors",
+      "timings": "08:30 AM - 05:30 PM",
+      "description": "ECE classrooms, VLSI/embedded systems labs, and department faculty offices.",
+      "coordinates": { "lat": 13.0241, "lng": 74.9672 },
+      "nearestNodeId": "node-ece-entrance"
+    },
+    {
+      "id": "mech-block",
+      "slug": "mech-block",
+      "name": "Mechanical Engineering & Workshop Block",
+      "shortName": "Mech Block",
+      "category": "academic",
+      "building": "Mechanical Wing",
+      "floor": "Ground & 1st Floor",
+      "timings": "08:30 AM - 05:00 PM",
+      "description": "Mechanical engineering classrooms, machine shop, CAD/CAM lab, and fluid mechanics lab.",
+      "coordinates": { "lat": 13.0245, "lng": 74.9683 },
+      "nearestNodeId": "node-mech-entrance"
+    },
+    {
+      "id": "civil-block",
+      "slug": "civil-block",
+      "name": "Civil Engineering Block",
+      "shortName": "Civil Block",
+      "category": "academic",
+      "building": "Civil Wing",
+      "floor": "Ground & 1st Floor",
+      "timings": "08:30 AM - 05:00 PM",
+      "description": "Civil engineering classrooms, surveying lab, and concrete testing laboratory.",
+      "coordinates": { "lat": 13.0243, "lng": 74.9687 },
+      "nearestNodeId": "node-mech-entrance"
+    },
+    {
+      "id": "auditorium",
+      "slug": "auditorium",
+      "name": "AIET Main Auditorium",
+      "shortName": "Auditorium",
+      "category": "auditorium",
+      "building": "Auditorium Complex",
+      "floor": "Ground Floor",
+      "timings": "08:30 AM - 07:00 PM",
+      "description": "Main venue for orientations, technical fests, symposiums, and college events.",
+      "coordinates": { "lat": 13.0231, "lng": 74.9665 },
+      "nearestNodeId": "node-audi-entrance"
+    },
+    {
+      "id": "cafeteria",
+      "slug": "cafeteria",
+      "name": "Student Cafeteria & Canteen",
+      "shortName": "Canteen",
+      "category": "canteen",
+      "building": "Food Court",
+      "floor": "Ground Floor",
+      "timings": "07:30 AM - 08:30 PM",
+      "description": "Campus dining, snacks, tea/coffee counter, and student hangout area.",
+      "coordinates": { "lat": 13.0235, "lng": 74.9686 },
+      "nearestNodeId": "node-canteen-junction",
+      "visitCount": 76
+    },
+    {
+      "id": "boys-hostel",
+      "slug": "boys-hostel",
+      "name": "AIET Boys Hostel",
+      "shortName": "Boys Hostel",
+      "category": "hostel",
+      "building": "Residential Zone North",
+      "floor": "Multi-Floor",
+      "timings": "Open 24 Hours",
+      "description": "On-campus residential hostel and mess facility for male students.",
+      "coordinates": { "lat": 13.0253, "lng": 74.9675 },
+      "nearestNodeId": "node-hostel-north"
+    },
+    {
+      "id": "girls-hostel",
+      "slug": "girls-hostel",
+      "name": "AIET Girls Hostel",
+      "shortName": "Girls Hostel",
+      "category": "hostel",
+      "building": "Residential Zone West",
+      "floor": "Multi-Floor",
+      "timings": "Open 24 Hours",
+      "description": "Secure on-campus residential hostel and dining hall for female students.",
+      "coordinates": { "lat": 13.0242, "lng": 74.9659 },
+      "nearestNodeId": "node-hostel-west"
+    },
+    {
+      "id": "sports-ground",
+      "slug": "sports-ground",
+      "name": "Campus Sports Ground & Track",
+      "shortName": "Sports Ground",
+      "category": "sports",
+      "building": "Outdoor Athletics Complex",
+      "floor": "Outdoor",
+      "timings": "06:00 AM - 07:30 PM",
+      "description": "Cricket/football ground, athletics track, basketball and volleyball courts.",
+      "coordinates": { "lat": 13.0226, "lng": 74.9690 },
+      "nearestNodeId": "node-sports-gate"
+    },
+    {
+      "id": "bus-bay",
+      "slug": "bus-bay",
+      "name": "College Bus Bay & Parking Area",
+      "shortName": "Bus Bay",
+      "category": "other",
+      "building": "Transit Zone",
+      "floor": "Outdoor",
+      "timings": "07:00 AM - 07:00 PM",
+      "description": "Boarding bay for college buses to Mangalore, Moodbidri, and Udupi plus visitor parking.",
+      "coordinates": { "lat": 13.0222, "lng": 74.9675 },
+      "nearestNodeId": "node-bus-bay"
+    },
+    {
+      "id": "placement-cell",
+      "slug": "placement-cell",
+      "name": "Training & Placement Cell",
+      "shortName": "Placement Cell",
+      "category": "office",
+      "building": "Main Administrative Building",
+      "floor": "1st Floor",
+      "timings": "09:00 AM - 05:00 PM",
+      "description": "Campus recruitment interviews, aptitude training, and corporate relations office.",
+      "coordinates": { "lat": 13.0230, "lng": 74.9677 },
+      "nearestNodeId": "node-admin-entrance",
+      "indoorNodeId": "node-admin-1f-placement",
+      "visitCount": 42
+    },
+    {
+      "id": "medical-room",
+      "slug": "medical-room",
+      "name": "Campus Medical & First Aid Room",
+      "shortName": "Medical Room",
+      "category": "medical",
+      "building": "Student Welfare Annex",
+      "floor": "Ground Floor",
+      "timings": "08:30 AM - 06:00 PM",
+      "description": "First aid support and student health assistance on campus.",
+      "coordinates": { "lat": 13.0227, "lng": 74.9668 },
+      "nearestNodeId": "node-audi-entrance"
+    }
+  ],
+  "nodes": [
+    { "nodeId": "node-main-gate", "lat": 13.0218, "lng": 74.9668, "label": "Main Gate Junction" },
+    { "nodeId": "node-bus-bay", "lat": 13.0222, "lng": 74.9675, "label": "Bus Bay Walkway" },
+    { "nodeId": "node-admin-entrance", "lat": 13.0229, "lng": 74.9674, "label": "Admin Block Entrance" },
+    { "nodeId": "node-audi-entrance", "lat": 13.0229, "lng": 74.9666, "label": "Auditorium & Medical Path" },
+    { "nodeId": "node-central-plaza", "lat": 13.0234, "lng": 74.9673, "label": "Central Academic Plaza" },
+    { "nodeId": "node-cse-entrance", "lat": 13.0237, "lng": 74.9679, "label": "CSE Block Entrance" },
+    { "nodeId": "node-ece-entrance", "lat": 13.0241, "lng": 74.9672, "label": "ECE Block Entrance" },
+    { "nodeId": "node-canteen-junction", "lat": 13.0235, "lng": 74.9685, "label": "Canteen Walkway" },
+    { "nodeId": "node-mech-entrance", "lat": 13.0244, "lng": 74.9683, "label": "Mech & Civil Courtyard" },
+    { "nodeId": "node-sports-gate", "lat": 13.0226, "lng": 74.9688, "label": "Sports Ground Path" },
+    { "nodeId": "node-hostel-west", "lat": 13.0241, "lng": 74.9661, "label": "Girls Hostel Walkway" },
+    { "nodeId": "node-hostel-north", "lat": 13.0251, "lng": 74.9675, "label": "Boys Hostel Walkway" },
+    { "nodeId": "node-cse-2f-lab", "lat": 13.0238, "lng": 74.96805, "label": "CSE 2nd Floor Computing Wing", "isIndoor": true, "floor": "2nd Floor" },
+    { "nodeId": "node-admin-1f-placement", "lat": 13.02298, "lng": 74.96765, "label": "Admin 1st Floor Placement Corridor", "isIndoor": true, "floor": "1st Floor" }
+  ],
+  "edges": [
+    { "edgeId": "e-01", "from": "node-main-gate", "to": "node-bus-bay", "distanceMeters": 88, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-02", "from": "node-main-gate", "to": "node-audi-entrance", "distanceMeters": 124, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-03", "from": "node-bus-bay", "to": "node-admin-entrance", "distanceMeters": 79, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-04", "from": "node-bus-bay", "to": "node-sports-gate", "distanceMeters": 148, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-05", "from": "node-audi-entrance", "to": "node-admin-entrance", "distanceMeters": 87, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-06", "from": "node-audi-entrance", "to": "node-central-plaza", "distanceMeters": 94, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-07", "from": "node-admin-entrance", "to": "node-central-plaza", "distanceMeters": 57, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-08", "from": "node-central-plaza", "to": "node-cse-entrance", "distanceMeters": 73, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-09", "from": "node-central-plaza", "to": "node-ece-entrance", "distanceMeters": 79, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-10", "from": "node-central-plaza", "to": "node-canteen-junction", "distanceMeters": 130, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-11", "from": "node-cse-entrance", "to": "node-canteen-junction", "distanceMeters": 69, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-12", "from": "node-cse-entrance", "to": "node-ece-entrance", "distanceMeters": 88, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-13", "from": "node-cse-entrance", "to": "node-mech-entrance", "distanceMeters": 89, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-14", "from": "node-canteen-junction", "to": "node-mech-entrance", "distanceMeters": 102, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-15", "from": "node-canteen-junction", "to": "node-sports-gate", "distanceMeters": 105, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-16", "from": "node-ece-entrance", "to": "node-hostel-west", "distanceMeters": 119, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-17", "from": "node-ece-entrance", "to": "node-hostel-north", "distanceMeters": 116, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-18", "from": "node-mech-entrance", "to": "node-hostel-north", "distanceMeters": 116, "bidirectional": true, "isAccessible": true },
+    { "edgeId": "e-19", "from": "node-admin-entrance", "to": "node-cse-entrance", "distanceMeters": 95, "bidirectional": true, "isAccessible": false, "surfaceType": "stairs" },
+    { "edgeId": "e-20", "from": "node-cse-entrance", "to": "node-cse-2f-lab", "distanceMeters": 22, "bidirectional": true, "isAccessible": true, "surfaceType": "indoor-lift-stairs" },
+    { "edgeId": "e-21", "from": "node-admin-entrance", "to": "node-admin-1f-placement", "distanceMeters": 18, "bidirectional": true, "isAccessible": true, "surfaceType": "indoor-lift-stairs" }
+  ],
+  "indoorMaps": {
+    "CSE & ISE Academic Block": {
+      "entranceNodeId": "node-cse-entrance",
+      "floors": [
+        { "floor": "Ground Floor", "rooms": ["Department Reception", "CSE Seminar Hall", "Staircase & Lift Lobby"] },
+        { "floor": "1st Floor", "rooms": ["CSE Lecture Halls (C-101 to C-106)", "HOD & Faculty Cabins"] },
+        { "floor": "2nd Floor", "rooms": ["Computer Science Laboratory (CS Lab)", "Networking & Project Lab", "Server Room"] }
+      ],
+      "directions": "Enter via CSE Block Entrance, take the central lift or main staircase to the 2nd Floor, and turn right into the Computing Wing."
+    },
+    "Main Administrative Building": {
+      "entranceNodeId": "node-admin-entrance",
+      "floors": [
+        { "floor": "Ground Floor", "rooms": ["Admissions Desk", "Principal Office", "Accounts & Fee Counter"] },
+        { "floor": "1st Floor", "rooms": ["Training & Placement Cell", "Examination Cell", "Board Room"] }
+      ],
+      "directions": "Enter the Main Administrative Building foyer and use the lobby staircase or elevator to reach the 1st Floor Placement Cell."
+    },
+    "Library Complex": {
+      "entranceNodeId": "node-central-plaza",
+      "floors": [
+        { "floor": "Ground Floor", "rooms": ["Issue/Return Counter", "Reference Section", "Newspaper & Periodicals"] },
+        { "floor": "1st Floor", "rooms": ["Main Reading Hall", "Digital E-Journal Lab", "Group Study Zone"] }
+      ],
+      "directions": "Enter from Central Academic Plaza; quiet reading halls and digital e-journal terminals are on the 1st Floor."
+    }
+  }
+}
