@@ -1,2 +1,11 @@
 node_modules/
 client/node_modules/
+client/dist/
+client/.vite/
+.env
+.env.local
+.env.deploybak
+.vercel/
+*.log
+.DS_Store
+Thumbs.db
